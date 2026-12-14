@@ -1,0 +1,13 @@
+workflows:
+  native-ios:
+    name: Ch1ld Native 1.0 - ARM64 staging
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      node: 22
+    scripts:
+      - name: Build AOT libraries and verify Zero 1.1 test package
+        script: bash codemagic-native.sh
+    artifacts:
+      - Ch1ld-Native-staging.sealed
