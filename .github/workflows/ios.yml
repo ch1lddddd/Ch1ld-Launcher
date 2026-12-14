@@ -6,7 +6,7 @@ on:
       image:
         type: choice
         default: macos-15
-        options: [macos-15, macos-26]
+        options: [macos-15, macos-26, macos-latest]
       edition:
         type: choice
         description: Runtime selection
@@ -122,6 +122,13 @@ jobs:
           pin=6482473aec1b0d7c36c34616eb7eba6241e2f3c6
           upstream="$(mktemp -d)"
           if [ "$EDITION" = Zero ]; then
+            if [ "${{ inputs.edition }}" = Native ]; then
+              lib=Natives/resources/Frameworks/libCh1ldNative.dylib
+              cp native-build/Native.dylib "$lib"
+              lipo "$lib" -verify_arch arm64
+              xcrun vtool -show-build "$lib" | grep -E 'platform IOS$'
+              install_name_tool -id @rpath/libCh1ldNative.dylib "$lib"
+            fi
             bash tools/zero/assemble.sh
             export CH1LD_ZERO=1
           else
@@ -188,3 +195,18 @@ jobs:
           shasum -a 256 Ch1ld-Launcher-1.1-${{ matrix.edition }}.ipa > SHA256SUMS
           git submodule status --recursive > submodules.txt
           echo "$GITHUB_SHA" > revision.txt
+
+      - name: Seal build for local testing
+        run: |
+          set -euo pipefail
+          if [ "${{ inputs.edition }}" = Native ]; then
+            test -s artifacts/Payload/AngelAuraAmethyst.app/Frameworks/libCh1ldNative.dylib
+          fi
+          python3 -m venv "$RUNNER_TEMP/seal"
+          "$RUNNER_TEMP/seal/bin/pip" install --only-binary=:all: cryptography==51.0.1
+          "$RUNNER_TEMP/seal/bin/python" ../package_crypto.py seal ../recipient.pub "Ch1ld-Launcher-1.1-$EDITION.ipa" build.sealed
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sealed-${{ inputs.edition }}-${{ matrix.edition }}
+          path: client/build.sealed
+          retention-days: 1

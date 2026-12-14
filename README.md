@@ -9,3 +9,5 @@ The manual iOS workflow uses standard macOS runners. JIT and Zero build and vali
 
 ## License
 Launcher changes dated 2026-12-14 are licensed under GPL-3.0. See LICENSE. Upstream attribution and third-party notices remain in their respective files and the pinned upstream tree.
+
+Build outputs are encrypted with the maintainer public key. No private key belongs in the repository. For your own fork use package_crypto.py keygen with a private file outside the checkout and recipient.pub as output. Use the open command with that private file, sealed file and destination path. Native packages are for linkage tests only. The launcher entry remains Zero until the native startup bridge is implemented.
