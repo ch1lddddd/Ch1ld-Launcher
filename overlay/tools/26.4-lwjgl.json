@@ -1,0 +1,68 @@
+{
+  "lwjgl-freetype": {
+    "path": "org/lwjgl/lwjgl-freetype/3.4.3-mojang-2.15.0/lwjgl-freetype-3.4.3-mojang-2.15.0.jar",
+    "sha1": "134bc57b83e78a7f954a0f078093e319739d42ea",
+    "size": 469281,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-freetype/3.4.3-mojang-2.15.0/lwjgl-freetype-3.4.3-mojang-2.15.0.jar"
+  },
+  "lwjgl-jemalloc": {
+    "path": "org/lwjgl/lwjgl-jemalloc/3.4.3-mojang/lwjgl-jemalloc-3.4.3-mojang.jar",
+    "sha1": "c3acb557577db1a4d751220212008f830cffbb61",
+    "size": 48140,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-jemalloc/3.4.3-mojang/lwjgl-jemalloc-3.4.3-mojang.jar"
+  },
+  "lwjgl-openal": {
+    "path": "org/lwjgl/lwjgl-openal/3.4.3-mojang/lwjgl-openal-3.4.3-mojang.jar",
+    "sha1": "d854a5d9fe6fd46dc5a0b5ab983600aace583986",
+    "size": 154762,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-openal/3.4.3-mojang/lwjgl-openal-3.4.3-mojang.jar"
+  },
+  "lwjgl-opengl": {
+    "path": "org/lwjgl/lwjgl-opengl/3.4.3-mojang/lwjgl-opengl-3.4.3-mojang.jar",
+    "sha1": "3d9aebed356a9bd8ace2bf0bb2236e65406b844e",
+    "size": 955505,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-opengl/3.4.3-mojang/lwjgl-opengl-3.4.3-mojang.jar"
+  },
+  "lwjgl-sdl": {
+    "path": "org/lwjgl/lwjgl-sdl/3.4.3-mojang/lwjgl-sdl-3.4.3-mojang.jar",
+    "sha1": "aabafe0964d7cc00ee316640c5bed52b3e630760",
+    "size": 990753,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-sdl/3.4.3-mojang/lwjgl-sdl-3.4.3-mojang.jar"
+  },
+  "lwjgl-shaderc": {
+    "path": "org/lwjgl/lwjgl-shaderc/3.4.3-mojang/lwjgl-shaderc-3.4.3-mojang.jar",
+    "sha1": "f6ee5cf5ecc748953ab4fbe68701e748e4c6d884",
+    "size": 153616,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3-mojang/lwjgl-shaderc-3.4.3-mojang.jar"
+  },
+  "lwjgl-spvc": {
+    "path": "org/lwjgl/lwjgl-spvc/3.4.3-mojang/lwjgl-spvc-3.4.3-mojang.jar",
+    "sha1": "4b81afdf569715e1e9a089b376960c77de292f4e",
+    "size": 150859,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-spvc/3.4.3-mojang/lwjgl-spvc-3.4.3-mojang.jar"
+  },
+  "lwjgl-stb": {
+    "path": "org/lwjgl/lwjgl-stb/3.4.3-mojang/lwjgl-stb-3.4.3-mojang.jar",
+    "sha1": "c5deb945fbb6bd8a77dbd43efa4d526b12c879db",
+    "size": 143188,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-stb/3.4.3-mojang/lwjgl-stb-3.4.3-mojang.jar"
+  },
+  "lwjgl-vma": {
+    "path": "org/lwjgl/lwjgl-vma/3.4.3-mojang/lwjgl-vma-3.4.3-mojang.jar",
+    "sha1": "aaf7b659b09a460ede3029a6ae003f63fd1d37b1",
+    "size": 110406,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-vma/3.4.3-mojang/lwjgl-vma-3.4.3-mojang.jar"
+  },
+  "lwjgl-vulkan": {
+    "path": "org/lwjgl/lwjgl-vulkan/3.4.3-mojang/lwjgl-vulkan-3.4.3-mojang.jar",
+    "sha1": "37381cbc0ef0f70bfe9eb8bfe8357177fa540943",
+    "size": 8877623,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-vulkan/3.4.3-mojang/lwjgl-vulkan-3.4.3-mojang.jar"
+  },
+  "lwjgl": {
+    "path": "org/lwjgl/lwjgl/3.4.3-mojang/lwjgl-3.4.3-mojang.jar",
+    "sha1": "bf4235b75bf1925989f832cd6953d001aff8dd86",
+    "size": 1258859,
+    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl/3.4.3-mojang/lwjgl-3.4.3-mojang.jar"
+  }
+}
