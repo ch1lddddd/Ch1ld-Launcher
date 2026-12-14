@@ -3,6 +3,10 @@ name: Ch1ld Launcher iOS
 on:
   workflow_dispatch:
     inputs:
+      image:
+        type: choice
+        default: macos-15
+        options: [macos-15, macos-26]
       edition:
         type: choice
         description: Runtime selection
@@ -17,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         edition: ${{ fromJSON((inputs.edition == 'Zero' || inputs.edition == 'Native') && '["Zero"]' || inputs.edition == 'JIT' && '["JIT"]' || '["JIT","Zero"]') }}
-    runs-on: macos-15
+    runs-on: ${{ inputs.image }}
     timeout-minutes: 60
     defaults:
       run:
